@@ -47,7 +47,6 @@ LOSSES = [
     ("TRUCK-02", "Quick drop", 2, "02:00", 10, 12),
     ("TRUCK-03", "Slow loss", 2, "00:30", 240, 20),
     ("TRUCK-05", "Drop while offline", 1, "01:15", 10, 30),
-    ("TRUCK-06", "Idling loss", 1, "22:00", 420, 20),
 ]
 SHORT_REFUEL = ("TRUCK-04", 25)                  # litres billed but not filled
 GLITCH = ("TRUCK-02", 1, "02:30")                # one reading 40 L too low
